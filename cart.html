@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CampusCart - Shopping Cart</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="cc-header">
+      <div class="cc-logo">
+        <img src="images/campuscart-logo.svg" alt="CampusCart logo" />
+      </div>
+      <nav class="cc-nav">
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart</a>
+        <a href="login.html" id="login-link">Login</a>
+        <a href="register.html" id="register-link">Register</a>
+        <span id="user-greeting" class="cc-user-greeting"></span>
+      </nav>
+    </header>
+
+    <main class="cc-main">
+      <section class="cc-cart-section">
+        <h2>Your Cart</h2>
+        <div id="cart-items" class="cc-cart-items"></div>
+        <div class="cc-cart-summary">
+          <span>Total: ₹<span id="cart-total">0.00</span></span>
+          <button id="checkout-btn" class="cc-btn-primary">Checkout</button>
+          <p id="cart-message" class="cc-message"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="cc-footer">
+      <p>&copy; <span id="year"></span> CampusCart</p>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/cart.js"></script>
+  </body>
+  </html>
+
+
